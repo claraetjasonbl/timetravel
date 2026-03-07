@@ -154,22 +154,9 @@ L'IA a été utilisée comme **outil d’assistance au développement et à la c
 
 ## Déploiement
 
-La webapp peut être déployée sur plusieurs plateformes gratuites :
-
-- Vercel  
-- Netlify  
-- GitHub Pages  
-
+La webapp est déployé sur un serveur
 Le déploiement permet de rendre le projet accessible publiquement via une URL.
-
----
-
-## Crédit des ressources
-
-Images et visuels utilisés pour illustrer les destinations :
-
-- banques d’images libres  
-- visuels générés dans le cadre du projet TimeTravel Agency  
+URL : https://timetravel.mathias-duprat.fr/
 
 ---
 
@@ -181,7 +168,7 @@ Projet réalisé dans le cadre du module :
 
 Formation :
 
-**Mastère Digital & IA — Ynov Campus**
+**Architecture d'intérieur — Ynov Campus**
 
 ---
 
